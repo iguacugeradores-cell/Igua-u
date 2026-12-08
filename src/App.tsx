@@ -508,12 +508,11 @@ export default function App() {
         <div className="absolute inset-0 z-0">
           <div className={`absolute inset-0 transition-opacity duration-700 ease-in-out ${activeSlide === 0 ? 'opacity-100' : 'opacity-0 pointer-events-none'}`}>
             <img
-              src="https://i.postimg.cc/50TLPv7L/Whats-App-Image-2026-07-22-at-15-05-58.jpg"
-              alt="Iguaçu Geradores Capa"
-              className="w-full h-full object-cover object-center opacity-45 lg:opacity-55"
-              referrerPolicy="no-referrer"
+              src="/assets/aistudio/WhatsApp_Image_2026-12-08_at_13.42.59_24d99a65.jpeg"
+              alt="Grupo Gerador Diesel Iguaçu Geradores"
+              className="w-full h-full object-cover object-[72%_center] lg:object-right opacity-60 lg:opacity-75"
             />
-            <div className="absolute inset-0 bg-gradient-to-r from-brand-dark via-brand-dark/95 to-brand-dark/50 lg:via-brand-dark/90 lg:to-transparent"></div>
+            <div className="absolute inset-0 bg-gradient-to-b from-brand-dark/90 via-brand-dark/75 to-brand-dark/80 lg:bg-gradient-to-r lg:from-brand-dark/95 lg:via-brand-dark/75 lg:to-brand-dark/30"></div>
           </div>
           <div className={`absolute inset-0 transition-opacity duration-700 ease-in-out ${activeSlide === 1 ? 'opacity-100' : 'opacity-0 pointer-events-none'}`}>
             <div className="absolute inset-0 bg-gradient-to-r from-brand-dark via-brand-blue/10 to-brand-dark opacity-30"></div>
