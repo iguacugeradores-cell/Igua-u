@@ -879,7 +879,7 @@ export default function App() {
             </p>
           </div>
           
-          <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-4">
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-9 gap-4">
             {[
               { name: 'WEG', filterKey: 'WEG' },
               { name: 'Baudouin', filterKey: 'Baudouin' },
@@ -888,7 +888,8 @@ export default function App() {
               { name: 'Scania', filterKey: 'all' },
               { name: 'Volvo Penta', filterKey: 'all' },
               { name: 'Cummins', filterKey: 'all' },
-              { name: 'Perkins', filterKey: 'all' }
+              { name: 'Perkins', filterKey: 'all' },
+              { name: 'WPOWER', filterKey: 'all' }
             ].map((brand, i) => (
               <div 
                 key={i} 
@@ -900,7 +901,7 @@ export default function App() {
                   }
                   scrollToSection('catalogo');
                 }}
-                className="bg-white rounded-xl p-6 border border-slate-200/60 hover:border-brand-blue/30 shadow-sm hover:shadow-md text-center transition-all cursor-pointer group flex flex-col justify-center items-center min-h-[90px]"
+                className="bg-white rounded-xl p-6 lg:px-3 border border-slate-200/60 hover:border-brand-blue/30 shadow-sm hover:shadow-md text-center transition-all cursor-pointer group flex flex-col justify-center items-center min-h-[90px]"
               >
                 <div className="font-heading font-black text-sm md:text-base text-slate-700 tracking-tight group-hover:text-brand-blue group-hover:scale-105 transition-all">
                   {brand.name}
